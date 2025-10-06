@@ -1,87 +1,123 @@
-### Windows ###
-# Windows thumbnail cache files
-Thumbs.db
-Thumbs.db:encryptable
-ehthumbs.db
-ehthumbs_vista.db
+# Компилированные классы
+*.class
 
-# Dump file
-*.stackdump
+# Файлы сборки
+target/
+build/
+out/
+bin/
+!**/src/main/**/target/
+!**/src/test/**/target/
 
-# Windows Installer files
-*.cab
-*.msi
-*.msix
-*.msm
-*.msp
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
 
-# Windows shortcuts
-*.lnk
+# Gradle
+.gradle/
+build/
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
+# Исключения для wrapper-ов
+!.mvn/wrapper/maven-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
 
-# testing
-/coverage
+# Файлы пакетирования
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
 
-# production
-/build
+# Логи
+logs/
+*.log
+log/
 
-# misc
+# Базы данных
+*.db
+*.sqlite
+*.h2.db
+
+# Файлы IDE
+## IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+## Eclipse
+.settings/
+.classpath
+.project
+*.tmp
+
+## NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+## VS Code
+.vscode/
+*.swp
+*.swo
+
+## JetBrains IDEs
+*.btp
+*.bti
+*.bak
+
+# Системные файлы
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Файлы операционной системы
+# Windows
+[Dd]esktop.ini
+$RECYCLE.BIN/
+# macOS
+.AppleDouble
+.LSOverride
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Файлы окружения
+.env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Файлы приложений
+*.orig
+*#
+*#
+.#*
+*.bak
 
-# Folder config file
-[Dd]esktop.ini
+# Файлы проверки покрытия кода
+jacoco.exec
+*.jacoco
+coverage/
 
-# Recycle Bin used on file shares
-$RECYCLE.BIN/
-
-# map
-style.css.map
-index.css.map
-
-# VUE
-.DS_Store
-
-# local env files
-.env.local
-.env.*.local
-
-# Log files
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# Editor directories and files
-.idea
-.vscode
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-
-# Tests
-/tests/e2e/videos/
-/tests/e2e/screenshots/
-
-# папка для тестирования
-coverage
-
-# Плагины и кеш
-node_modules
-.cache
-
-# Сборка
-dist
+# Файлы профилирования
+*.hprof
